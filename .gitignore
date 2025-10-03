@@ -1,0 +1,14 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/DreamSaver/.vs/DreamSaver/CopilotIndices/17.14.1204.46620
+/DreamSaver/.vs
+/DreamSaver/DreamSaver/bin/Debug/net8.0
+/DreamSaver/DreamSaver/obj
+/DreamSaver/DreamSaver.Core/bin/Debug/net8.0
+/DreamSaver/DreamSaver.Infrastructure/bin/Debug/net8.0
+/DreamSaver/DreamSaver.Infrastructure/obj
+/DreamSaver/DreamSaver.Tests/bin/Debug/net8.0
+/DreamSaver/DreamSaver.Tests/obj
+/DreamSaver/DreamSaver.Core/obj
